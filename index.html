@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estrellas Fugaces</title>
+  <link rel="shortcut icon" href="/imagenes/icons8-sol-32.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="libraries/p5.min.js"></script>
+</head>
+
+<body>
+
+  <div id="main-box">
+
+    <header>
+      <h1>Estrellas Fugaces</h1>
+      <section id="descripcion">
+        <p>Una noche estrellada donde cada destello es un deseo en movimiento. Hacé clic para crear nuevas estrellas fugaces.</p>
+      </section>
+    </header>
+
+    <main>
+      <div id="canvas-container"></div>
+
+      <section id="explicacion">
+        <h2>Sobre la simulación</h2>
+        <p>
+          En el centro de la escena se encuentra una estrella cuya masa crece a medida que absorbe las partículas que la rodean.
+          Cada interacción suma energía al sistema, lo que incrementa su tamaño y refuerza su atracción gravitatoria.
+        </p>
+        <p>
+          A medida que su masa aumenta, también lo hace su influencia sobre el entorno: las trayectorias se curvan con mayor intensidad
+          y las partículas cercanas son atraídas con más fuerza.
+        </p>
+        <p>
+          Este proceso de acumulación energética también se refleja en su color, que evoluciona progresivamente evidenciando un aumento en su energía interna.
+        </p>
+        <p class="hint">
+          Seguí interactuando y observá con atención… quizás descubras que el sistema no es tan estable como parece.
+        </p>
+      </section>
+
+      <section id="backrooms-section">
+        <header class="section-header">
+          <h2>Pasillos Infinitos</h2>
+          <p>Un pasillo 3D en desplazamiento continuo, inspirado en la sensación inquietante de recorrer habitaciones repetidas.</p>
+        </header>
+
+        <div id="backrooms-container"></div>
+
+        <section id="explicacion-3d">
+          <h2>Sobre la escena 3D</h2>
+          <p>
+            Esta segunda simulación utiliza un canvas en tres dimensiones. El escenario se desplaza automáticamente en un recorrido cerrado,
+            generando la ilusión de un espacio que se repite una y otra vez.
+          </p>
+          <p>
+            La plataforma, los muros y las luces están organizados como un pequeño pasillo modular. Al repetirse el movimiento,
+            el espacio parece continuar más allá de lo visible, reforzando una atmósfera extraña y artificial.
+          </p>
+          <p class="hint">
+            El movimiento es simple y constante: el entorno avanza en loop frente a una cámara fija.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <aside>
+      <section id="info">
+        <h2>Integrantes</h2>
+
+        <div id="integrantes">
+
+          <div class="persona">
+            <img src="imagenes/juan.jpeg" alt="Juan">
+            <p>Juan Ezequiel de la Serna</p>
+          </div>
+
+          <div class="persona">
+            <img src="imagenes/cavali.jpeg" alt="Santiago">
+            <p>Santiago Valentín Cavalli</p>
+          </div>
+
+          <div class="persona">
+            <img src="imagenes/alejo.jpeg" alt="Alejandro">
+            <p>Alejandro Martínez</p>
+          </div>
+
+        </div>
+      </section>
+    </aside>
+
+    <footer>
+      <p>
+        Diseño Multimedial - Diseño y Programación Web I - Turno Tarde - DMT3AP - Profesor Jonathan Emanuel Cruz - 2026
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="sketch.js"></script>
+
+</body>
+</html>
